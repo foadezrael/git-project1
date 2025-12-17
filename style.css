@@ -1,5 +1,11 @@
-
+h1 {
+font-size: xx-large;
+}
 
 body {
     background-color: brown;
+}
+
+.slider {
+    color: rgba(9, 56, 97, 0.4);
 }
